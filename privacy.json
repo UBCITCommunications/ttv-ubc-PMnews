@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-01T03:18:16.832009+00:00",
+  "generated_at": "2026-12-02T11:24:33.819493+00:00",
   "count": 8,
   "items": [
+    {
+      "id": "1048",
+      "title": "Recognizing Predatory Conferences and Journals",
+      "link": "https://privacymatters.ubc.ca/news/recognizing-predatory-conferences-and-journals",
+      "image": "https://privacymatters.ubc.ca/sites/default/files/inline-images/Library%20Banner.jpg",
+      "pub_iso": "2026-12-01T17:22:35+00:00",
+      "summary": "Judging whether a publication is credible isn't always straightforward, especially for early career researchers and graduate students. Some invitations to publish in a journal or present at a conference can come from \"predatory journals\" and conference organizers. These for-profit entities often charge fees without following publishing best…",
+      "tag": "Security Bulletin"
+    },
     {
       "id": "1047",
       "title": "Data Privacy and Cybersecurity Habits to Start Next Year With",
@@ -63,15 +72,6 @@
       "image": "https://privacymatters.ubc.ca/sites/default/files/inline-images/Why%20Cybersecurity%20Basics%20Will%20Always%20Matter%20%E2%80%94%20Even%20With%20AI.jpg",
       "pub_iso": "2026-10-26T19:26:04+00:00",
       "summary": "AI is reshaping how we work and learn at UBC. It can streamline tasks, support research, and spark innovation. But as AI tools advance, so do the techniques used by cybercriminals. Attackers are now able to craft highly personalized, convincing scams at a speed and scale that would have been impossible even a few years ago. This doesn’t mean we…",
-      "tag": "Article"
-    },
-    {
-      "id": "1038",
-      "title": "Predictability: The Enemy of Online Safety",
-      "link": "https://privacymatters.ubc.ca/news/predictability-enemy-online-safety",
-      "image": "https://privacymatters.ubc.ca/sites/default/files/inline-images/Predictability%20-%20The%20Enemy%20of%20Online%20Safety.jpg",
-      "pub_iso": "2026-10-26T18:25:05+00:00",
-      "summary": "Cybercriminals are not searching for chaos—they’re searching for patterns . In a large, complex environment like UBC, where faculty and staff rely on well-established routines to keep work moving, those habits can unintentionally create a roadmap for attackers. Predictable behaviour, predictable passwords, even predictable technical settings, all…",
       "tag": "Article"
     }
   ]
