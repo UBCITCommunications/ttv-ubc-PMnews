@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-15T10:23:28.402965+00:00",
+  "generated_at": "2026-12-16T06:10:34.836633+00:00",
   "count": 8,
   "items": [
+    {
+      "id": "1049",
+      "title": "Navigating An Evolving Cybersecurity Environment at UBC",
+      "link": "https://privacymatters.ubc.ca/evolving-cybersecurity-environment",
+      "image": "https://privacymatters.ubc.ca/sites/default/files/inline-images/Navigating%20an%20evolving%20cybersecurity%20environment%20at%20UBC.jpg",
+      "pub_iso": "2026-12-15T15:21:31+00:00",
+      "summary": "Over the past several months, we have seen a significant escalation in the frequency, speed, and complexity of cybersecurity threats affecting UBC and organizations around the world. Malicious actors are increasingly using AI to identify vulnerabilities, automate aspects of attacks, and exploit weaknesses at a speed and scale that would have been…",
+      "tag": "Security Bulletin"
+    },
     {
       "id": "1048",
       "title": "Recognizing Predatory Conferences and Journals",
@@ -13,7 +22,7 @@
     },
     {
       "id": "1047",
-      "title": "Data Privacy and Cybersecurity Habits to Start Next Year With",
+      "title": "Data Privacy and Cybersecurity Habits to Start the New Year With",
       "link": "https://privacymatters.ubc.ca/news/data-privacy-and-cybersecurity-habits-start-next-year",
       "image": "https://privacymatters.ubc.ca/sites/default/files/inline-images/Data%20Privacy%20and%20Cybersecurity%20Habits%20to%20Start%20Next%20Year%20With.jpg",
       "pub_iso": "2026-11-25T19:29:59+00:00",
@@ -64,15 +73,6 @@
       "pub_iso": "2026-10-29T16:09:46+00:00",
       "summary": "The Privacy Matters team was pleased to bring Cybersecurity Awareness Month to the UBC Okanagan campus for the first time this year on October 20th. The event welcomed faculty and staff for an afternoon of networking, learning, and community building centered on the shared responsibility of cybersecurity at UBC. Attendees heard from Chief…",
       "tag": "News"
-    },
-    {
-      "id": "1039",
-      "title": "Why Cybersecurity Basics Will Always Matter — Even With AI",
-      "link": "https://privacymatters.ubc.ca/news/why-cybersecurity-basics-will-always-matter-even-ai",
-      "image": "https://privacymatters.ubc.ca/sites/default/files/inline-images/Why%20Cybersecurity%20Basics%20Will%20Always%20Matter%20%E2%80%94%20Even%20With%20AI.jpg",
-      "pub_iso": "2026-10-26T19:26:04+00:00",
-      "summary": "AI is reshaping how we work and learn at UBC. It can streamline tasks, support research, and spark innovation. But as AI tools advance, so do the techniques used by cybercriminals. Attackers are now able to craft highly personalized, convincing scams at a speed and scale that would have been impossible even a few years ago. This doesn’t mean we…",
-      "tag": "Article"
     }
   ]
 }
